@@ -1,5 +1,5 @@
 # pacer-alternative
-The Pacer Alternative repository is for the 1776 Commission and will be use This Pacer Alternative repository to post Common Law Court actions against the corrupt state.
+The Pacer Alternative repository is for the 1776 Commission and will use This Pacer Alternative repository to post Common Law Court actions against the corrupt state.
 
 A Weekly Legal Video Call to Organize and Stop Google from locking-down Android #250
 Link: https://github.com/keepandroidopen/keepandroidopen.github.io/issues/250
